@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-poster"
+version = "0.1.0"
+description = "CLI tool to upload videos simultaneously to YouTube, Instagram, and Twitter/X"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.1",
+    "requests>=2.31",
+    "requests-oauthlib>=1.3",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+    "moviepy>=1.0",
+    "cryptography>=41.0",
+]
+
+[project.scripts]
+social-poster = "social_poster.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
